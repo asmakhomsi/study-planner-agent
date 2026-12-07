@@ -76,7 +76,8 @@ on each event, with floating local times like `busy.ics`, so it should import in
 
 | Folder | What it is |
 |---|---|
-| `runs_gemini/` | **Real model runs, the ones to grade.** `_previous/` holds an earlier run that hit the rate limit. `replan_partial/` is a run stopped by the daily limit, kept because it shows the model debugging an empty plan. |
+| `results/` | **The graded two-model comparison** (see "Two LLMs" above and `RESULTS.md`). |
+| `runs_gemini/` | Real Gemini runs from the first version, kept as development history; not part of the comparison. `_previous/` holds an earlier run that hit the rate limit. `replan_partial/` is a run stopped by the daily limit, kept because it shows the model debugging an empty plan. |
 | `runs_offline/` | Deterministic replay with the scripted LLM, used by the tests. Not a real model. |
 | `runs/` | Only the 2-line 402 error traces from a rerun with no credit. |
 
